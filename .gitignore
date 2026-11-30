@@ -224,5 +224,5 @@ __marimo__/
 
 
 
-*.tif
-*.tiff
+#*.tif
+#*.tiff
